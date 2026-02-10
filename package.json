@@ -1,0 +1,27 @@
+{
+  "name": "tweet-x-scraper",
+  "version": "1.0.0",
+  "description": "Cross-platform Twitter (X) intelligence scraper with automated scheduling",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js --run-once",
+    "install-browser": "npx playwright install chromium"
+  },
+  "keywords": [
+    "twitter",
+    "scraper",
+    "x",
+    "playwright"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.7",
+    "node-cron": "^3.0.3",
+    "playwright": "^1.58.2",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "winston": "^3.17.0"
+  }
+}
