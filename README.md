@@ -15,7 +15,7 @@ Automated cross-platform Twitter (X) scraper that collects tweets every hour bas
 
 ## Prerequisites
 
-- **Node.js** >= 18 LTS
+- **Node.js** v20.18.0
 - **Google Chrome** installed on the system
 - **PM2** (optional, for production): `npm install -g pm2`
 
